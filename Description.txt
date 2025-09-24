@@ -1,0 +1,57 @@
+Server Setup
+
+Built using Node.js and Express.js.
+
+Listens on a port (e.g., 3000) for HTTP requests.
+
+Handles incoming requests and sends responses in JSON format.
+
+Data Storage
+
+Uses an in-memory array to store cards.
+
+Each card has properties:
+
+id (unique identifier)
+
+suit (Hearts, Diamonds, Clubs, Spades)
+
+value (Ace, 2–10, Jack, Queen, King)
+
+API Endpoints
+
+GET /cards: Returns all cards in the collection.
+
+POST /cards: Adds a new card to the collection. Requires suit and value in the request body.
+
+GET /cards/:id: Retrieves a card by its unique ID.
+
+DELETE /cards/:id: Deletes a card by its ID from the collection.
+
+HTTP Methods
+
+GET: For fetching data.
+
+POST: For creating new data.
+
+DELETE: For removing data.
+
+Error Handling
+
+Returns JSON errors if a card with a given ID does not exist.
+
+Ensures invalid requests do not crash the server.
+
+Middleware and Validation
+
+Can include middleware to validate incoming data and log requests.
+
+Helps maintain data integrity and server reliability.
+
+Purpose and Learning Outcome
+
+Teaches REST principles and routing in Express.js.
+
+Demonstrates CRUD operations on in-memory data.
+
+Prepares for building more complex APIs with databases.
